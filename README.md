@@ -213,13 +213,13 @@ Some technologies are planned for future development.
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/algorithm-lab.git
+git clone https://github.com/YOUR_USERNAME/pg-algorithm-lab.git
 ```
 
 ### Navigate to the Project
 
 ```bash
-cd algorithm-lab
+cd pg-algorithm-lab
 ```
 
 ### Explore an Algorithm
